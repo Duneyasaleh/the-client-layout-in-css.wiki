@@ -34,7 +34,7 @@ body{
 ik heb eigelijk niet per elke lay-out en comment gepusht, ik wist wel hoe werkt grid en ik had t snel gedaan, ik kwan
 ## Testen
 
-ik heb eigenlijk niet echt iets getest alleen mijn klasgenoten late zien enz. 
+ik heb met suus getest en blijkbaar ik heb basic layout 2x gemaakt en 7 niet en de online link klopt niet echt ;) 
 
 
 
